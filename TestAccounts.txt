@@ -1,0 +1,10 @@
+User0,A0,2069.8880096515636,Checking,true
+User1,A1,5221.522937701483,Checking,false
+User2,A2,8967.712333685064,Savings,true
+User3,A3,3729.291171426915,Checking,false
+User4,A4,668.6478778128812,Checking,false
+User5,A5,5118.711466576438,Checking,false
+User6,A6,8929.386914173541,Checking,false
+User7,A7,4833.694813968235,Savings,false
+User8,A8,1843.3527506767978,Checking,false
+User9,A9,983.7117903941183,Checking,false
